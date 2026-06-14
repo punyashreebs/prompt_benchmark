@@ -1,0 +1,6 @@
+echo .env > .gitignore
+echo results/ >> .gitignore
+.env
+results/
+__pycache__/
+*.pyc
